@@ -59,11 +59,11 @@ export const Hero: React.FC = () => {
   return (
     <section
       id="home"
-      className="relative min-h-screen flex items-center justify-center pt-28 pb-16 overflow-hidden bg-white"
+      className="relative min-h-screen flex items-center justify-center pt-28 pb-16 overflow-hidden bg-bg-theme"
     >
       {/* Soft background glow matching light/dark mode */}
-      <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-blue-400/20 dark:bg-blue-600/10 blur-[120px] rounded-full -z-10 animate-pulse-glow" />
-      <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-pink-400/10 dark:bg-purple-600/10 blur-[120px] rounded-full -z-10 animate-pulse-glow" style={{ animationDelay: '2s' }} />
+      <div className="absolute top-1/4 left-0 w-80 h-80 bg-blue-400/20 dark:bg-blue-600/10 blur-[120px] rounded-full -z-10 animate-pulse-glow" />
+      <div className="absolute bottom-1/4 right-0 w-80 h-80 bg-pink-400/10 dark:bg-purple-600/10 blur-[120px] rounded-full -z-10 animate-pulse-glow" style={{ animationDelay: '2s' }} />
 
       <div className="max-w-6xl mx-auto px-6 w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center justify-center pt-6">
 
@@ -83,11 +83,6 @@ export const Hero: React.FC = () => {
               src={profileImg} 
               alt="Ajisha TP" 
               className="w-full h-full object-cover rounded-2xl"
-              style={{ 
-                mixBlendMode: 'multiply',
-                maskImage: 'linear-gradient(to right, transparent 0%, black 15%, black 85%, transparent 100%)',
-                WebkitMaskImage: 'linear-gradient(to right, transparent 0%, black 15%, black 85%, transparent 100%)'
-              }}
             />
           </div>
         </motion.div>
